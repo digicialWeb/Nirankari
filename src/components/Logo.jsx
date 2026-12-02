@@ -1,0 +1,2 @@
+import React from 'react'
+export default function Logo({light=false}) { return <a href="/" className={`inline-flex flex-col items-center leading-none ${light?'text-ivory':'text-charcoal'}`} aria-label="Nirankari Furniture House home"><span className="font-sans text-[19px] sm:text-[22px] font-light tracking-[.25em]">NIRANKARI</span><span className="mt-2 flex items-center gap-2 text-[8px] tracking-[.28em]"><i className="block h-px w-5 bg-current"/>FURNITURE HOUSE<i className="block h-px w-5 bg-current"/></span></a> }
